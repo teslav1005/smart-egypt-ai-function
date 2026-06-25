@@ -1,0 +1,13 @@
+{
+  "project": "YOUR_PROJECT_ID",
+  "functions": [
+    {
+      "id": "smart-egypt-ai-function",
+      "name": "ai-function",
+      "runtime": "node-21.0", 
+      "path": ".",
+      "entrypoint": "src/main.js",
+      "buildSpecification": "s-1vcpu-512mb"
+    }
+  ]
+}
